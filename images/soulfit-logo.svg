@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 230">
+  <title>SoulFit</title>
+  <defs>
+    <symbol id="wordmark" viewBox="0 0 1010 230">
+      <g fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="square" stroke-linejoin="round">
+        <path d="M116 88 C113 66 97 55 68 55 H57 C30 55 17 70 17 91 C17 113 32 125 58 125 H78 C105 125 120 140 120 163 C120 188 104 204 77 204 H60 C33 204 17 191 15 168" stroke-linecap="round"/>
+        <ellipse cx="207" cy="130" rx="59" ry="77"/>
+        <path d="M302 57 V149 C302 185 322 207 352 207 C382 207 403 185 403 149 V57" stroke-linecap="round"/>
+        <path d="M445 57 V204 H542"/>
+        <path d="M445 17 H991 V145"/>
+      </g>
+      <g fill="none" stroke="#8b3dff" stroke-width="15" stroke-linecap="square" stroke-linejoin="round">
+        <path d="M650 207 V65 H755 M650 132 H721 M802 65 V207 M847 65 H950 M899 65 V207"/>
+      </g>
+      <rect x="192" y="114" width="30" height="32" rx="2" fill="#8b3dff"/>
+    </symbol>
+  </defs>
+  <use href="#wordmark"/>
+</svg>
